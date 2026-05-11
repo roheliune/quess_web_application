@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">    
+<head>
+    
+    <meta charset="UTF-8">
+    <title>Quess Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<div class="app">
+    <div class="app-header">
+        <img class="app-logo" src="assets/quess-logo.png" alt="Quess logo" />
+        <div class="app-title-wrap">
+            <h1 id="app-title"><span id="app-title-text">Quess</span></h1>
+            <div class="app-subtitle" id="app-subtitle">Basit ve Eğlenceli Quiz Uygulaması!</div>
+        </div>
+    </div>
+
+    <div id="nickname-screen" class="nickname">
+        <div class="quess-brand">
+            <div class="quess-brand-text">
+                <div class="quess-name">Quess Hakkında ! </div>
+                <div class="quess-about">Bir Üniversite projesi olarak geliştirilmiş basit ve eğlenceli quiz web uygulaması. Kategori başına 5 sorudan oluşan kısa ve eğlenceli quizlerle İngilizce kelime haznenizi test edin. Birden çok kategori arasından keyfinizce size en uygun olanı seçin, karşılaştığınızsoruları cevaplayın ve puanınızı görün. İyi Eğlenceler!</div>
+            </div>
+        </div>
+
+        <hr class="section-divider" />
+
+        <div class="nickname-form">
+            <h2 class="categories-title">Kullanıcı Adınızı Giriniz :</h2>
+            <input id="nickname-input" class="nickname-input" type="text" maxlength="20" placeholder="Örn: rabia" />
+            <button id="nickname-continue-btn">Devam</button>
+        </div>
+    </div>
+
+    <div id="quiz-categories" class="categories">
+        <h2 class="categories-title">Kategori seç</h2>
+        <div class="categories-grid">
+            <button class="btn category-btn" data-category="meyveler">Meyveler</button>
+            <button class="btn category-btn" data-category="esyalar">Eşyalar</button>
+            <button class="btn category-btn" data-category="hayvanlar">Hayvanlar</button>
+            <button class="btn category-btn" data-category="havadurumlari">Hava Durumları</button>
+            <button class="btn category-btn" data-category="kiyafetler">Kıyafetler</button>
+        </div>
+    </div>
+
+    <div class="quiz" id="quiz-area">
+    <h2 id="question" style="font-size: 18px;">
+        Soruları yanıtlayarak kendinizi test edin!
+    </h2>
+    <div id="answer-buttons">
+        <button class="btn"> Cevap 1</button>
+        <button class="btn"> Cevap 2</button>
+        <button class="btn"> Cevap 3</button>
+    </div>
+    <div class="quiz-actions">
+        <button id="next-btn">Sonraki Soru</button>
+        <button id="back-to-categories-btn">Kategoriye Dön</button>
+    </div>
+    </div>
+</div>
+<script src="script.js"></script>
+
+</body>       
+</html>
